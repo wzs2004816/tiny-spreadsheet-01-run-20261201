@@ -1,1 +1,1 @@
-Tiny spreadsheet evaluator.
+Tiny spreadsheet.
